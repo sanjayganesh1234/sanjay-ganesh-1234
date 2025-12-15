@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Box</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f2f2f2;
+      font-family: Arial, sans-serif;
+    }
+
+    form {
+      display: flex;
+      width: 400px;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 4px 0 0 4px;
+      outline: none;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      background: #4285f4;
+      color: white;
+      cursor: pointer;
+      border-radius: 0 4px 4px 0;
+    }
+
+    button:hover {
+      background: #357ae8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Replace YOUR_EMAIL with your real email -->
+  <form action="https://formsubmit.co/YOUR_EMAIL" method="POST">
+    
+    <!-- The search input -->
+    <input type="text" name="search_query" placeholder="Search here..." required>
+
+    <!-- Optional hidden fields -->
+    <input type="hidden" name="_subject" value="New Search Query">
+    <input type="hidden" name="_captcha" value="false">
+
+    <button type="submit">Search</button>
+  </form>
+
+</body>
+</html>
